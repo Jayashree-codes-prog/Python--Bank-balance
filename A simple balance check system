@@ -1,0 +1,32 @@
+# Bank Management System
+balance = 1000
+
+while True:
+    print('\n1. Check Balance')
+    print('2. Deposit')
+    print('3. Withdraw')
+    print('4. Exit')
+
+    choice = input('Enter choice (1/2/3/4): ')
+
+    if choice == '1':
+        print('Balance =', balance)
+
+    elif choice == '2':
+        Amount = float(input('Deposit amount: '))
+        balance += Amount
+        print('New balance =', balance)
+
+    elif choice == '3':
+        Amount = float(input('Withdraw amount: '))
+        if Amount <= balance:
+            balance -= Amount
+            print('New balance =', balance)
+        else:
+            print('Insufficient balance!')
+
+    elif choice == '4':
+        break
+
+    else:
+        print('Invalid choice')
